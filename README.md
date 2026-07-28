@@ -1,2 +1,2 @@
 # RS-MALC
-Remote sensing image captioning
+RS-MALC is a long-form remote-sensing image caption dataset containing 166,599 image-caption records compiled from 13 public remote-sensing datasets. The dataset provides multi-sentence English descriptions designed to capture visible objects, land-cover context, object attributes, spatial layouts, and conservative scene descriptions. Captions were generated and refined through a multi-agent workflow that combines object-level lexical constraints, deterministic vision-language generation, text-only quality review, and image-grounded caption rewriting.
